@@ -1,59 +1,24 @@
 {
  "user": "sanjog1000",
- "snapshot_utc": "2026-12-12 17:19",
- "public_repos": 6,
+ "snapshot_utc": "2026-12-13 13:39",
+ "public_repos": 7,
  "followers": 4,
  "stars": 0,
- "contributions_year": 108,
- "active_days": 24,
- "current_streak": 0,
+ "contributions_year": 113,
+ "active_days": 26,
+ "current_streak": 2,
  "longest_streak": 4,
  "languages": {
-  "C++": 583637,
+  "C++": 889297,
+  "Python": 498473,
   "Cuda": 244194,
-  "Python": 201826,
   "TypeScript": 79350,
   "CSS": 23035,
-  "CMake": 13768,
+  "CMake": 22842,
   "C": 2932,
   "HTML": 545
  },
  "calendar": [
-  {
-   "date": "2025-12-07",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-08",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-09",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-10",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-11",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-12",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-13",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-14",
    "level": 0,
@@ -1871,8 +1836,13 @@
   },
   {
    "date": "2026-12-12",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-13",
+   "level": 2,
+   "count": 4
   }
  ],
  "source": "GitHub REST API (public) + public contribution calendar; private activity excluded"
